@@ -186,7 +186,7 @@ void free_tree(struct Node* node) {
 
 void run_program4(void) {
     char choice;
-    int c; // для очистки буфера
+    int c;
     
     do {
         struct Node* root = NULL;
@@ -195,7 +195,6 @@ void run_program4(void) {
         printf("Введите имя файла: ");
         scanf("%255s", filename);
         
-        // Очистка буфера
         while ((c = getchar()) != '\n' && c != EOF);
 
         FILE* file = fopen(filename, "r");
@@ -227,7 +226,6 @@ void run_program4(void) {
         printf("\nИспользовать другой файл? (y/n): ");
         scanf(" %c", &choice);
         
-        // Очистка буфера
         while ((c = getchar()) != '\n' && c != EOF);
         
         free_tree(root);

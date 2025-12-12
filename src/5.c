@@ -76,7 +76,7 @@ void printFloydMatrix(int dist[N][N]){
 void run_program5(void){
     int graph[N][N] = {0};
     int distFloyd[N][N], parentFloyd[N][N];
-    int c; // для очистки буфера
+    int c;
 
     graph[0][8]=20; graph[0][7]=3; graph[0][6]=1; graph[0][1]=2;
     graph[1][7]=3; graph[1][4]=4; graph[1][2]=5;
@@ -89,8 +89,7 @@ void run_program5(void){
     int start, end;
     printf("Введите начальный узел (1-%d): ", N);
     scanf("%d",&start);
-    
-    // Очистка буфера
+
     while ((c = getchar()) != '\n' && c != EOF);
     
     if(start<1 || start>N){ 
@@ -101,7 +100,6 @@ void run_program5(void){
     printf("Введите конечный узел (1-%d): ", N);
     scanf("%d",&end);
     
-    // Очистка буфера
     while ((c = getchar()) != '\n' && c != EOF);
     
     if(end<1 || end>N){ 

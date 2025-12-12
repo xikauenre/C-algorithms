@@ -16,13 +16,11 @@ int main(void) {
         printf("Выбор: ");
         
         if (scanf("%d", &choice) != 1) {
-            // Очищаем буфер прямо здесь
             int c;
             while ((c = getchar()) != '\n' && c != EOF);
             continue;
         }
         
-        // Очищаем буфер после scanf
         int c;
         while ((c = getchar()) != '\n' && c != EOF);
         
